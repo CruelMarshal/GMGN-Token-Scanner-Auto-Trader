@@ -32,4 +32,4 @@ By automating the initial research and security checks, the bot allows you to qu
 Get the latest version of the scanner and start trading securely.
 
 👉 **[Download from Releases](../../releases)**
-                                               
+                                                
